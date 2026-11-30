@@ -1,28 +1,28 @@
 class RfabricdCore < Formula
   desc "Bridges a robot to the rFabric platform; minimal build without interactive media"
   homepage "https://rfabric.io"
-  version "0.2.21"
+  version "0.2.22"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.21/rfabricd-core_0.2.21_darwin_arm64.tar.gz"
-      sha256 "ecd126d45909e05c4824b559dceb43da9a10867149a01bbea9c89b13e7b64306"
+      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.22/rfabricd-core_0.2.22_darwin_arm64.tar.gz"
+      sha256 "4395857c016c61090456f0bf6ca97ac6bcbbf5b5e62e69edaa3fd1842555f771"
     end
     on_intel do
-      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.21/rfabricd-core_0.2.21_darwin_amd64.tar.gz"
-      sha256 "3c06ced7aa40236ed89a39f7b516f483f80333154fab962dbc11f32f166374f0"
+      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.22/rfabricd-core_0.2.22_darwin_amd64.tar.gz"
+      sha256 "26041f8a04af6757100bd2474c8245ae67a50b2c6a5e0299c21d1ccb2c72ab0d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.21/rfabricd-core_0.2.21_linux_arm64.tar.gz"
-      sha256 "9666c734faf78d6fd2ee713c3f1b7b7df2e1c95c2c97f29721f91de7a818df3e"
+      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.22/rfabricd-core_0.2.22_linux_arm64.tar.gz"
+      sha256 "5f508d3cc5db7d8a07c78f9af08afde26c1028bb377c5b3185385855243fc21f"
     end
     on_intel do
-      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.21/rfabricd-core_0.2.21_linux_amd64.tar.gz"
-      sha256 "5df00d1be2c92a90f27cd988879b3e5dbb756c885f905f27094a1b6604da4ba7"
+      url "https://github.com/rfabric/rfabricd/releases/download/v0.2.22/rfabricd-core_0.2.22_linux_amd64.tar.gz"
+      sha256 "191252e693277d8b88dfe96e425c62cbe8a507a9479e45894a827116024e7d30"
     end
   end
 
