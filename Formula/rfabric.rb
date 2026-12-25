@@ -5,13 +5,13 @@
 class Rfabric < Formula
   desc "CLI for the rFabric robotics lifecycle platform"
   homepage "https://rfabric.io"
-  version "0.1.38"
+  version "0.1.39"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rfabric/cli/releases/download/v0.1.38/rfabric_0.1.38_darwin_amd64.tar.gz"
-      sha256 "c0437ac5ad83fc6fd4e3bdc8e7d8750813b2eddbf4205833acf5ea0b3bc81dc2"
+      url "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_darwin_amd64.tar.gz"
+      sha256 "0e68820075a73c0854ba75beeb339a24caeb1c0c959ed30d3ce7519c680139b7"
 
       define_method(:install) do
         bin.install "rfabric"
@@ -19,8 +19,8 @@ class Rfabric < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rfabric/cli/releases/download/v0.1.38/rfabric_0.1.38_darwin_arm64.tar.gz"
-      sha256 "444dff9e0cc0021478edb09bc90cbe97404fba6f93cf4d2bd6f6e4b727298696"
+      url "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_darwin_arm64.tar.gz"
+      sha256 "8252d32f52311789baafa0d1d2c272072fcf876010650b7c94e773a27c9c06e3"
 
       define_method(:install) do
         bin.install "rfabric"
@@ -31,16 +31,16 @@ class Rfabric < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rfabric/cli/releases/download/v0.1.38/rfabric_0.1.38_linux_amd64.tar.gz"
-      sha256 "0e43244fe656126b997ee32b83efe15c294f45a17aeba71e26ed50ce0e66c07a"
+      url "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_linux_amd64.tar.gz"
+      sha256 "e87b177f1c2604f6de9788b2a07b8a8f8e322a8fa57457939a17fc7ca80a0e67"
       define_method(:install) do
         bin.install "rfabric"
         man1.install Dir["man/*.1"]
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rfabric/cli/releases/download/v0.1.38/rfabric_0.1.38_linux_arm64.tar.gz"
-      sha256 "58e3e526e41c7546c940db9095ed083d52757481882d89a892b92dba48393f7c"
+      url "https://github.com/rfabric/cli/releases/download/v0.1.39/rfabric_0.1.39_linux_arm64.tar.gz"
+      sha256 "114c6d38db11c10109d81b29693659cba9e52732559a3b9f13f7c6ba953196e1"
       define_method(:install) do
         bin.install "rfabric"
         man1.install Dir["man/*.1"]
